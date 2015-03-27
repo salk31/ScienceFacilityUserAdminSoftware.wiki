@@ -13,7 +13,7 @@ We are a growing team that develops software solutions for colleagues across the
 * Telerik ASP.NET AJAX
 * iText
 
-### We are trying to stop using
+### We are desperately trying to get rid of
 * Microsoft Access (VBA)
 
 ## Projects
