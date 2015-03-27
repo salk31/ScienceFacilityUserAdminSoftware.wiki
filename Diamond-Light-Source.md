@@ -8,7 +8,14 @@ http://www.diamond.ac.uk/
 * JEE - Tomcat, JPA, JSR-303
 * GWT - Java compiled to JavaScript web application talking via RequestFactory
 * Oracle - SQL datastore
+
+### Integration
+We integrate with:
 * CAS single sign on
+* iCat
+* iSpyB
+* Cashless
+* C*Cure
 
 ### Contact us
 
