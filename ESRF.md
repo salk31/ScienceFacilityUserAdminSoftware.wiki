@@ -25,7 +25,7 @@ We integrate with:
 * Financial management system for user reimbursement
 * Site entrance database
 * Event manager for workshop/conference management
-* Hotel booking
+* User accommodation booking
 * QlikView for data analysis
 
 ## Team
