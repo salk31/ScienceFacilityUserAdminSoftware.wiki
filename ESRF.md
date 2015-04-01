@@ -30,7 +30,9 @@ We integrate with:
 
 ## Team
 
-We are four developers at the ESRF collaborating with two developers at the [EMBL Hamburg](http://www.embl-hamburg.de/) who use the same software. We are extremely skilled in aperitif events and French breakfast happenings! Come to see us to get some delicious croissants and more (... especially weight).
+We are four developers at the ESRF collaborating with two developers at the [EMBL Hamburg](http://www.embl-hamburg.de/) who use the same software.
+
+We are extremely skilled in aperitif events and French breakfast happenings! Come to see us to get some delicious croissants and more (... especially weight).
 
 ## Contact us
 Stefan Schulze (Technical Lead) - stefan dot schulze at esrf dot fr
