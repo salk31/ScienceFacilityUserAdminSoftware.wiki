@@ -20,6 +20,7 @@ We integrate with:
 * iCAT
 * TomoDB (tomography database)
 * LDAP staff database
+* Umbrella (European authentication system)
 * Access management system for physical access controlled by badges
 * Staff absence management system
 * Financial management system for user reimbursement
