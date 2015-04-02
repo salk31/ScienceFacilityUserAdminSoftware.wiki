@@ -1,3 +1,5 @@
+Links to software/services that may be of particular interest:
+
 http://fullcalendar.io - HTML/JavaScript calendar (thanks Markus).
 
 
