@@ -6,6 +6,7 @@ CON – More work for Aria writing Adapters
 
 CON – Polling only from Aria could be less efficient if want low latencies
 
+
  
 
 B – Aria Master, UAS slave, Aria specific API
