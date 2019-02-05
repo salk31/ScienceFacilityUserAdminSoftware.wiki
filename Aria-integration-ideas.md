@@ -1,0 +1,43 @@
+A – Aria Master, UAS slave, non-Aria specific API
+
+PRO – Least work for facilities
+
+CON – More work for Aria writing Adapters
+
+CON – Polling only from Aria could be less efficient if want low latencies
+
+ 
+
+B – Aria Master, UAS slave, Aria specific API
+
+CON – Have to harmonise APIs across all facilities
+
+CON – More work for facilities
+
+PRO – Could/should be clearer what a facility would need to provide?
+
+CON – Less flexible as a new API to rule them all? Harder to expose facility specific quirks.
+
+ 
+
+C – P2P, non-Aria specific API
+
+CON – Need to get authentication working two ways
+
+CON – Harder to debug
+
+CON – lot of work for the facility
+
+PRO – Efficient low latency
+
+ 
+
+D – P2P, Aria specific API
+
+CON – Need to get authentication working two ways
+
+CON – Harder to debug
+
+CON – Really lot of work for the facility
+
+PRO – Efficient low latency
