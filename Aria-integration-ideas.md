@@ -1,3 +1,8 @@
+## Spec questions
+* Current style, user driven, acceptable?
+* How can/should authorise person linking?
+* DLS side (possible other facilities) multiple rows might have same orcid? Same person but multiple accounts for data security reasons.
+
 ## Architecture
 
 ### A – Aria Master, UAS slave, non-Aria specific API
