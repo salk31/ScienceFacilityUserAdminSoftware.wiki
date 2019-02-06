@@ -9,7 +9,7 @@
 ### A – Aria Master, UAS slave, non-Aria specific API
 
 * PRO – Least work for facilities
-* CON – More work for Aria writing Adapters
+* CON – More work for Aria writing Adapters (Facilities could pay?)
 * CON – Polling only from Aria could be less efficient if want low latencies
 
 
