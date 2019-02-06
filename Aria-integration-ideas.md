@@ -22,7 +22,7 @@
 * CON – Harder to debug
 * CON – lot of work for the facility
 * PRO – Efficient low latency
-* CON - No single system can on problems
+* CON - No single system can now all problems
 
 
  
