@@ -2,6 +2,7 @@
 * Current style, user driven, acceptable?
 * How can/should authorise person linking?
 * DLS side (possible other facilities) multiple rows might have same orcid? Same person but multiple accounts for data security reasons.
+* Does Aria need all users to login? For some just need the numbers?
 
 ## Architecture
 
@@ -44,3 +45,14 @@
 ## Linking (users, proposals?)
 ### A - Sync system(s) refuses and nags object owner to do needed work e.g. register in other system with orcid id
 ### B - Pull into staging area (which side(s)?) and resolve locally.
+
+## Feedback
+### A - Facility provides the sub set, super set (needed by Aria) completed in Aria?
+* PRO - Only needs to be implemented once
+* CON - User asked to fill out to forms
+* CON - With feed from facility would need to sync if changes?
+
+### B - Super set on facility
+* CON - All facilities need to implement the same question * N (Aria still need to implement so N+1?)
+
+## Reporting
