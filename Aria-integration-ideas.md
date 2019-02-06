@@ -44,4 +44,5 @@ CON - No single system can report on what is stuck
 
 ## Linking (users, proposals?)
 A - Sync system(s) refuses and nags object owner to do needed work e.g. register in other system with orcid id
+
 B - Pull into staging area (which side(s)?) and resolve locally.
