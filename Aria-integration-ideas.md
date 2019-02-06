@@ -41,6 +41,11 @@
 * PRO – Efficient low latency
 * CON - No single system can report on what is stuck
 
+### E - Facility master, Aria slave
+* CON - Single API
+* PRO - Gives facilities more control of how/when/what is synced
+* CON - Need N implementations?
+
 
 ## Linking (users, proposals?)
 ### A - Sync system(s) refuses and nags object owner to do needed work e.g. register in other system with orcid id
