@@ -75,3 +75,4 @@
 ## Additional API if A
 * Proposal list include "external id"
 * Person search/get by orcid id
+* Proposal create, with investigators
