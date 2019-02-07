@@ -3,6 +3,15 @@
 * How can/should authorise person linking?
 * DLS side (possible other facilities) multiple rows might have same orcid? Same person but multiple accounts for data security reasons.
 * Does Aria need all users to login? For some just need the numbers?
+* How are/should relevant proposals in UAS be identified?
+
+### Scenarios?
+* Proposal (ready) in Aria but not in Facility
+* Proposal update in Aria
+* Proposal update in Facility
+* Conflicting update in both
+* New relevant proposal in facility
+* New proposals in both but not linked
 
 ## Architecture
 
@@ -17,9 +26,10 @@
 
 ### B – Aria Master, UAS slave, Aria specific API
 * CON – Have to harmonise APIs across all facilities
-* CON – More work for facilities
+* CON – More work for facilities -> slower?
 * PRO – Could/should be clearer what a facility would need to provide?
 * CON – Less flexible as a new API to rule them all? Harder to expose facility specific quirks.
+* CON - Illusion that would be identical, bound to be quirks.
 
  
 
