@@ -71,3 +71,7 @@
 * CON - All facilities need to implement the same question * N (Aria still need to implement so N+1?)
 
 ## Reporting
+
+## Additional API if A
+* Proposal list include "external id"
+* Person search/get by orcid id
