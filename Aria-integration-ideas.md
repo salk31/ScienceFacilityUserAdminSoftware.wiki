@@ -76,3 +76,6 @@
 * Proposal list include "external id"
 * Person search/get by orcid id
 * Proposal create, with investigators
+* List sessions, by proposal?
+* Get session, including start/end, delivered shifts, particpents?
+* Send back feedback, part of session or own entity?
