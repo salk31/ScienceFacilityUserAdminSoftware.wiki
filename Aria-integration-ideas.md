@@ -1,17 +1,27 @@
 ## Spec questions
 * Current style, user driven, acceptable?
+  * User office indicates not acceptable
 * How can/should authorise person linking?
+  * Option A: ORCID id
+  * Option B: email addresses
+  * Do we allow un-linking at any point?
+  * Once authorised, are external IDs stored? If stored, linked to what? User/proposals?
 * DLS side (possible other facilities) multiple rows might have same orcid? Same person but multiple accounts for data security reasons.
+  * Are these accounts linked (ie. one user id)? Or are they fully separate accounts? We can't do this in ORCID currently but I think I just need to fix this.
 * Does Aria need all users to login? For some just need the numbers?
+  * By login, do you mean register? Not sure I follow this 
 * How are/should relevant proposals in UAS be identified?
+  * Good question - present Instruct funding option to user based on user's country and instrument's selected? (Exact restrictions to be discussed more widely).
 
 ### Scenarios?
 * Proposal (ready) in Aria but not in Facility
 * Proposal update in Aria
 * Proposal update in Facility
+  * Q. What elements will we allow to be updated? We might want to restrict some behaviour.
 * Conflicting update in both
 * New relevant proposal in facility
 * New proposals in both but not linked
+ * Q. Situation requires further thought. When would linking not happen? If user hasn't selected Diamond in ARIA or Instruct in Diamond
 
 ## Architecture
 
