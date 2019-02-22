@@ -9,19 +9,19 @@
 * DLS side (possible other facilities) multiple rows might have same orcid? Same person but multiple accounts for data security reasons.
   * Are these accounts linked (ie. one user id)? Or are they fully separate accounts? We can't do this in ORCID currently but I think I just need to fix this.
 * Does Aria need all users to login? For some just need the numbers?
-  * By login, do you mean register? Not sure I follow this 
+  * By login, do you mean register? Not sure I follow this (SH: I mean register and then login to do something. Was wondering if a user just comes on a visit maybe you just need the head count for your reports?)
 * How are/should relevant proposals in UAS be identified?
-  * Good question - present Instruct funding option to user based on user's country and instrument's selected? (Exact restrictions to be discussed more widely).
+  * Good question - present Instruct funding option to user based on user's country and instrument's selected? (Exact restrictions to be discussed more widely). (SH: I was thinking it could probably just do access routes, DLS responsibility to identify proposals that have the wrong access route)
 
 ### Scenarios?
 * Proposal (ready) in Aria but not in Facility
 * Proposal update in Aria
 * Proposal update in Facility
-  * Q. What elements will we allow to be updated? We might want to restrict some behaviour.
+  * Q. What elements will we allow to be updated? We might want to restrict some behaviour. (SH: investigators? abstract? science case (PDF))
 * Conflicting update in both
 * New relevant proposal in facility
 * New proposals in both but not linked
- * Q. Situation requires further thought. When would linking not happen? If user hasn't selected Diamond in ARIA or Instruct in Diamond
+ * Q. Situation requires further thought. When would linking not happen? If user hasn't selected Diamond in ARIA or Instruct in Diamond (SH: Some user puts a proposal into both system but doesn't link them? Choose wrong access route in UAS and doesn't get option to link... to existing aria proposal. I think this should be rare with decent system)
 
 ## Architecture
 
